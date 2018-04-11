@@ -18,19 +18,19 @@
 `<Name of Masternode(Use the name you entered earlier for simplicity)> <Unique IP address>:37658 <The result of Step 3> <Result of Step 4> <The number after the long line in Step 4>`
 
 6.Goto your VPS - cd ~/.Innoket, open Innoket.conf file
-> ``rpcuser=long random username``
-> ``rpcpassword=longer random password``
-> ``rpcallowip=127.0.0.1``
-> ``listen=0``
-> ``server=1``
-> ``daemon=1``
-> ``logtimestamps=1``
-> ``maxconnections=256``
-> ``masternode=1``
-> ``externalip=your unique public ip address``
-> ``bind=your unique public ip address``
-> ``masternodeaddr=your unique public ip address:37658``
-> ``masternodeprivkey=Result of Step 3``
+ `rpcuser=long random username
+ rpcpassword=longer random password
+ rpcallowip=127.0.0.1
+ listen=0
+ server=1
+ daemon=1
+ logtimestamps=1
+ maxconnections=256
+ masternode=1
+ externalip=your unique public ip address
+ bind=your unique public ip address
+ masternodeaddr=your unique public ip address:37658
+ masternodeprivkey=Result of Step 3`
 
 7.Start your daemon on VPS./innoketd
 
